@@ -9,6 +9,7 @@ EndClass
 Class Test Extends A
   Constructor(value As String)
     This.value = value
+    Return This
   EndConstructor
 
   Sub hello()
