@@ -1,7 +1,7 @@
 Class Hello
     Main()
         Dim tile As Image
-        tile = New Image("./data/Overworld.png")
+        tile = Image.Load("./data/Overworld.png")
 
 	Dim scale As Number
 	scale = 1
