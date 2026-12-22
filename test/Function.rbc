@@ -1,0 +1,11 @@
+Class MainClass
+  Function Fib(n As Number) As Number
+        If n < 2 Then Return n
+	Return This.Fib(n - 2) + This.Fib(n - 1)
+  EndFunction
+
+  Main()
+    Screen.Print(This.Fib(10))
+    Keyboard.Wait()
+  EndMain
+EndClass

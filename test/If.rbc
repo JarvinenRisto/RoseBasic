@@ -1,0 +1,19 @@
+Class Hello
+    Main()
+		If 9 > 10 Then Screen.Print("Hello world!") //Epätosi
+
+		If 1 > 2
+			Screen.Print("1 on suurempi kuin 2") //Epätosi		
+		Else
+			Screen.Print("2 on suurempi kuin 1") //Tosi	
+		EndIf
+
+		If 0 <> 1 And 4 < 5 Then Screen.Print("Nolla ei ole yhtäkuin 1 ja 4 on pienempi kuin 5") //Tosi
+
+		If Not 0 Then Screen.Print("Not 0 on yhtäkuin TRUE") //Tosi
+
+		If 0 Or 0 Or 1 Then Screen.Print("0 on FALSE mutta 1 on TRUE") //Tosi
+
+        Keyboard.Wait()
+    EndMain
+EndClass

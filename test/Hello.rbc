@@ -1,0 +1,26 @@
+Class Vector
+	Dim x, y As Number
+
+	Constructor(x As Number, y As Number)
+		This.x = x
+		THis.y = y
+		Return This
+	EndConstructor
+
+	Operator +=(other As Vector)
+		This.x += other.x
+		This.y += other.y
+		Return This
+	EndOperator
+EndClass
+
+Class Hello
+	Main()
+		Dim a, b As Vector
+		a = New Vector(1,1)
+		b = New Vector(1,2)
+		a += b
+		Debug(a.x)
+		Debug(a.y)
+    EndMain
+EndClass

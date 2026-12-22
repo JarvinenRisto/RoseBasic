@@ -1,0 +1,18 @@
+Use "./Irrlicht.rbc"
+
+Class IrrlichtTest
+    Main()
+		Screen.Destroy()
+
+        Irrlicht.OpenScreen(640, 480)
+		Irrlicht.SetTitle("RoseBasic irrlicht")
+
+		Irrlicht.LoadPk3("./data/map-20kdm2.pk3", "20kdm2.bsp")
+
+        Repeat
+            Irrlicht.DrawScreen()
+        Until Irrlicht.ShouldClose()
+
+        Irrlicht.CloseScreen()
+    EndMain
+EndClass

@@ -1,0 +1,12 @@
+Class Hello
+    Main()
+        TileMap.Load("./data/map.til", "./data/Inner.png")
+
+		Camera.SetScale(2)
+
+        Repeat
+	   	   TileMap.Draw()
+           Screen.Draw()
+        Until Screen.ShouldClose()
+    EndMain
+EndClass

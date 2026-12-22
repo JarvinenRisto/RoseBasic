@@ -1,0 +1,11 @@
+Class Irrlicht
+    Import "./libIrrlicht"
+		LoadPk3(pk3 As AsciiString, bsp As AsciiString) Alias "irrLoadPk3"
+        OpenScreen(width As Number, heigth As Number) Alias "irrOpenScreen"
+        CloseScreen() Alias "irrCloseScreen"
+		SetTitle(title As AsciiString) Alias "irrSetTitle"
+        DrawScreen() Alias "irrDraw"
+        ShouldClose() Alias "irrShouldClose"
+        LoadObject(mesh As AsciiString, texture As AsciiString) Alias "irrLoadObj"
+    EndImport
+EndClass

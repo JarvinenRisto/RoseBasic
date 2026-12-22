@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PBEditStyle>
+	<Styling>
+		<Style name="NONE" fontNr="0" foreColor="212,212,212" underlineColor=""/>
+		<Style name="KEYWORD" fontNr="1" foreColor="200,135,190"/>
+		<Style name="FUNCTION" fontNr="0" foreColor="220,220,170"/>
+		<Style name="STRUCTURE" fontNr="0" foreColor="75,200,175"/>
+		<Style name="TEXT" fontNr="0" foreColor="155,220,255"/>
+		<Style name="QUOTE" fontNr="0" foreColor="235,150,130"/>
+		<Style name="STRING" fontNr="0" foreColor="205,145,120"/>
+		<Style name="COMMENT" fontNr="0" foreColor="106,155,85"/>
+		<Style name="NUMBER" fontNr="0" foreColor="180,205,170"/>
+		<Style name="POINTER" fontNr="0" foreColor="155,220,255"/>
+		<Style name="CONSTANT" fontNr="0" foreColor="235,150,130"/>
+		<Style name="OPERATOR" fontNr="0" foreColor="250,100,100"/>
+		<Style name="BACKSLASH" fontNr="0" foreColor="220,220,220"/>
+		<Style name="COMMA" fontNr="0" foreColor="220,220,220"/>
+		<Style name="BRACKET" fontNr="0" foreColor="220,220,220"/>
+		<Style name="LABEL" fontNr="0" foreColor="85,155,215"/>
+		<Style name="REPEATEDSELECTION" fontNr="" foreColor="" backColor="85,85,80"/>
+		<Style name="CODEMATCH" fontNr="1" foreColor="220,135,190" backColor="85,85,80" underlineColor="TextColor"/>
+		<Style name="CODEMISMATCH" fontNr="" foreColor="255,128,128" backColor="128,64,64" underlineColor = "TextColor"/>
+		<Style name="BRACKETMATCH" fontNr="0" foreColor="128,255,128" backColor="64,128,64"/>
+		<Style name="BRACKETMISMATCH" fontNr="0" foreColor="255,128,128" backColor="128,64,64"/>
+	</Styling>
+
+	<Keywords>
+		<keyword name="Module,Class" style="KEYWORD" fold="1" indent="0,1"/>
+		<keyword name="EndModule,EndClass" style="KEYWORD" fold="-1" indent="-1,0"/>
+		<keyword name="Function,Sub,Main" style="KEYWORD" fold="1" indent="0,1"/>
+		<keyword name="EndFunction" style="KEYWORD" fold="-1" indent="-1,0"/>
+		<keyword name="EndSub" style="KEYWORD" fold="-1" indent="-1,0"/>
+		<keyword name="EndMain" style="KEYWORD" fold="-1" indent="-1,0"/>
+		<keyword name="Case,Default,Elsef" style="KEYWORD" indent="-1,1"/>
+		<keyword name="EndSelect" style="KEYWORD" indent="-2,0"/>
+		<keyword name="Select" style="KEYWORD" indent="0,2"/>
+		<keyword name="For,If,Import,Class,Repeat,While,With" style="KEYWORD" indent="0,1"/>
+		<keyword name="EndIf,EndImport,EndWith,EndClass,Next,Until,Wend" style="KEYWORD" indent="-1,0"/>
+		<keyword name="And,As,Break,Continue,Debug,Dim,End,Extends,Not,Or,Return,Static,Private,Public,Protected,ReDim,Step,To,Use,Xor" style="KEYWORD"/>
+	</Keywords>
+
+	<Syntax>
+		<SyntaxString name="Module'EndModule'" flags="CONTAINER"/>
+		<SyntaxString name="Function'EndFunction'" flags="CONTAINER,PROCEDURE"/>
+		<SyntaxString name="Sub'EndSub'" flags="CONTAINER,PROCEDURE"/>
+		<SyntaxString name="Return" flags="RETURN"/>
+		<SyntaxString name="For'To,Step,Next'|To'Step,Next'|Step'Next'" flags="LOOP"/>
+		<SyntaxString name="Repeat'Until,Forever'" flags="LOOP"/>
+		<SyntaxString name="While'Wend'" flags="LOOP"/>
+		<SyntaxString name="Break" flags="BREAK"/>
+		<SyntaxString name="Continue" flags="CONTINUE"/>
+		<SyntaxString name="Class'Extends,EndClass'|Extends'EndClass'"/>	
+		<SyntaxString name="If'ElseIf,Else,EndIf'|ElseIf'ElseIf,Else,EndIf'|Else'EndIf'"/>
+		<SyntaxString name="Select'Case,Default,EndSelect'|Case'Case,To,Default,EndSelect'|To'To,Case,Default,EndSelect'|Default'EndSelect'"/>
+		<SyntaxString name="With'EndWith'"/>
+		<SyntaxString name="Import'EndImport'"/>
+		<SyntaxString name="(')'"/>
+	</Syntax>
+  
+	<LineContinuation>
+		<Keyword name="+ , | and or xor"/>
+	</LineContinuation>
+
+	<Comments>
+		<Keyword comment="//"/>
+		<Keyword uncomment=""/>
+	</Comments>
+</PBEditStyle>

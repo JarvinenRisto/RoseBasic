@@ -1,0 +1,21 @@
+Class Primitives
+  Main()
+	SetClockCycle(FALSE)
+
+	Dim scale As Number
+	scale = 1
+
+	Repeat
+		Screen.Color(100, 145, 100)
+		Screen.Dot(150, 10)
+		Screen.Box(0, 0, 64, 64)
+		Screen.Line(40, 40, 100, 40)
+		Screen.Circle(200, 200, 100)
+
+		Screen.Color(255, 255, 255)
+		Screen.Text(0,0,"Hello world!")
+
+		Screen.Draw()
+	Until Screen.ShouldClose()
+  EndMain
+EndClass

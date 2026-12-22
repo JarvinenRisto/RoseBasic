@@ -1,0 +1,31 @@
+Class Test
+   Dim message As String
+
+   Constructor(value As String)
+	This.message = value
+	Return This
+   EndConstructor
+
+   Sub msg()
+        Screen.Print(This.message)
+   EndSub
+
+   Static Sub hello()
+	Screen.Print("Static Hello from Test!")
+   EndSub
+EndClass
+
+Class MainClass
+  Main()
+    Test.hello()
+
+    Dim instance, instance2 As Test
+    instance = New Test("Hello from instance!")
+    instance.msg()
+
+    instance2 = New Test("Hello from instance two!")
+    instance2.msg()
+
+    Keyboard.Wait()
+  EndMain
+EndClass

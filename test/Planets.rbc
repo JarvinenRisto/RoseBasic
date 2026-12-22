@@ -1,0 +1,52 @@
+Class Planets
+    Dim mercury, venus, earth, mars, jupiter, saturn As Number
+
+    Constructor()
+        This.mercury = 1
+        This.venus = 1
+        This.earth = 1
+        This.mars = 1
+        This.jupiter = 1
+        This.saturn = 1
+        Return This
+    EndConstructor
+
+    Function getMercury()
+        Return This.mercury
+    EndFunction
+
+    Function getVenus()
+        Return This.venus
+    EndFunction
+
+    Function getEarth()
+        Return This.earth
+    EndFunction
+
+    Function getMars()
+        Return This.mars
+    EndFunction
+
+    Function getJupiter()
+        Return This.jupiter
+    EndFunction
+
+    Function getSaturn()
+        Return This.saturn
+    EndFunction
+EndClass
+
+Class PerformanceTest
+    Main()
+        Dim system As Planets
+        system = New Planets()
+
+        Dim total As Number
+
+        While total < 100000000
+            total = total + system.mercury + system.venus + system.earth + system.mars + system.jupiter + system.saturn
+        EndWhile
+        
+        Debug(total)
+    EndMain
+EndClass

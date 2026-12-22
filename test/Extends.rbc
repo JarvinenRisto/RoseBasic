@@ -1,0 +1,26 @@
+Class A
+  Protected Dim value As String
+
+  Sub setValue(msg As String)
+    value = msg
+  EndSub
+EndClass
+
+Class Test Extends A
+  Constructor(value As String)
+    This.value = value
+  EndConstructor
+
+  Sub hello()
+    Screen.Print(This.value)
+  EndSub
+EndClass
+
+Class MainClass
+  Main()
+    Dim testInstance As Test
+    testInstance = New Test("Hello world!")
+    testInstance.hello()
+    Keyboard.Wait()
+  EndMain
+EndClass

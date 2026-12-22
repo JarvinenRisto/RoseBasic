@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RBSettings>
+	<Settings>
+		<Setting name="enableStyling" value="1"/>
+		<Setting name="enableScrollBarHorizontal" value="1"/>
+		<Setting name="enableScrollBarVertical" value="1"/>
+		<Setting name="enableZooming" value="1"/>
+		<Setting name="enableLineNumbers" value="1"/>
+		<Setting name="enableShowCurrentLine" value="1"/>
+		<Setting name="enableFolding" value="1"/>
+		<Setting name="enableIndentation" value="1"/>
+		<Setting name="enableCaseCorrection" value="1"/>
+		<Setting name="enableShowWhiteSpace" value="0"/>
+		<Setting name="enableIndentationLines" value="1"/>
+		<Setting name="enableHorizontalFoldLines" value="1"/>
+		<Setting name="enableAutoComplete" value="1"/>
+		<Setting name="enableAutoClosingBracket" value="1"/>
+		<Setting name="enableAutoClosingKeyword" value="1"/>
+		<Setting name="enableDictionary" value="1"/>
+		<Setting name="enableSyntaxHighlight" value="1"/>
+		<Setting name="enableBeautify" value="1"/>
+		<Setting name="enableMultiCursor" value="1"/>
+		<Setting name="enableSplitScreen" value="1"/>
+		<Setting name="enableRepeatedSelection" value="1"/>
+		<Setting name="enableSelectPastedText" value="0"/>
+		<Setting name="enableWordWrap" value="0"/>
+		<Setting name="enableReadOnly" value="0"/>
+		<Setting name="enableShowModifiedLines" value="1"/>
+		<Setting name="wordWrapMode" value="None"/>
+		<Setting name="wordWrapSize" value="0"/>
+		<Setting name="indentationMode" value="Auto"/>
+		<Setting name="useRealTab" value="1"/>
+		<Setting name="tabSize" value="4"/>
+		<Setting name="fontName" value="Consolas"/>
+		<Setting name="lineHeight" value="11"/>
+		<Setting name="scrollbarWidth" value="15"/>
+		<Setting name="topBorderSize" value="5"/>
+		<Setting name="leftBorderSize" value="15"/>
+		<Setting name="newLineChar" value="10"/>
+		<Setting name="foldChar" value="1"/>
+		<Setting name="cursorBlinkDelay" value="500"/>
+		<Setting name="cursorClickSpeed" value="500"/>
+		<Setting name="cursorCompareMode" value="NoCase"/>
+		<Setting name="autoCompleteMaxRows" value="10"/>
+		<Setting name="autoCompleteMinCharacterCount" value="2"/>
+		<Setting name="autoCompleteMode" value="FindAtBegin"/>
+		<Setting name="repeatedSelectionMinCharacterCount" value="0"/>
+		<Setting name="repeatedselectionmode" value="NoCase|WholeWord"/>
+	</Settings>
+	
+	<Colors>
+		<Color name="defaultText" value="50,30,60"/>                    
+		<Color name="selectedText" value="255,255,255"/>
+		<Color name="cursor" value="80,60,120"/>
+		<Color name="inactiveBackground" value="250,250,250"/>         
+		<Color name="currentBackground" value="255,255,255"/>            
+		<Color name="selectionBackground" value="190,150,220"/>          
+		<Color name="currentLine" value="245,245,245"/>
+		<Color name="currentLineBackground" value="245,245,245"/>
+		<Color name="currentLineBorder" value="210,200,220"/>
+		<Color name="inactiveLineBackground" value="248,248,248"/>
+		<Color name="indentationGuides" value="220,210,230"/>
+		<Color name="horizontalFoldLines" value="220,210,230"/>
+		<Color name="lineNr" value="130,110,140"/>
+		<Color name="currentLineNr" value="90,70,140"/>
+		<Color name="lineNrBackground" value="245,245,245"/>
+		<Color name="modifiedLine" value="255,215,230"/>
+		<Color name="foldIcon" value="130,110,150"/>
+		<Color name="foldIconBorder" value="110,90,130"/>
+		<Color name="foldIconBackground" value="245,245,245"/>
+	</Colors>
+</RBSettings>

@@ -1,0 +1,80 @@
+Class Node
+	Dim value As Number
+	Dim N As Node
+
+	Constructor(value As Number)
+		This.value = value
+		This.N = 0
+		Return This
+	EndConstructor
+EndClass
+
+Class List
+	Dim head, tail As Node
+	
+	Constructor()
+		This.head = 0
+		This.tail = 0
+		Return This
+	EndConstructor
+
+	Sub add(value As Number)
+		Dim N As Node
+		N = new Node(value)
+
+		If Not This.head
+			This.head = N
+			This.tail = N
+		Else
+			This.tail.N = N
+			This.tail = N
+		EndIf
+	EndSub
+
+	Sub remove(value As Number)
+		Dim N, PREV As Node
+	
+		N = This.head
+		PREV = 0
+
+		While N <> 0
+			If N.value == value
+				If Not PREV 
+					This.head = N.N 	
+				Else
+					PREV.N = N.N
+				EndIf
+
+				Return 0
+			EndIf
+
+			PREV = N
+			N = N.N
+		EndWhile
+	EndSub
+
+	Sub write()
+		Dim N As Node
+		N = This.head
+
+		While N <> 0
+			Debug(N.value)
+			N = N.N
+		EndWhile
+	EndSub
+EndClass
+
+Class MainClass
+  Main()
+	Dim I As Number
+	Dim l As List
+
+	l = New List()
+
+	For I = 0 To 9
+		l.add(I)
+	Next
+	
+	l.write()
+  EndMain
+EndClass

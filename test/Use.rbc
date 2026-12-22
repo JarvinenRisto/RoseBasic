@@ -1,0 +1,8 @@
+Use "./FunctionTest.rbc"
+
+Class UseTest
+  Main()
+  	Screen.Print(FunctionTest.Sum(5, 6, 7))
+	Keyboard.Wait()
+  EndMain
+EndClass

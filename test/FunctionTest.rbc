@@ -1,0 +1,10 @@
+Class FunctionTest
+  Function Sum(a As Number, b As Number, c As Number) As Number
+	Return a + b * c
+  EndFunction
+
+  Function Fib(n As Number) As Number
+        If n < 2 Then Return n
+	Return This.Fib(n - 2) + This.Fib(n - 1)
+  EndFunction
+EndClass

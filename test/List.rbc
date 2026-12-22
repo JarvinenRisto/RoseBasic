@@ -1,0 +1,45 @@
+Class Node
+	Dim value As Number
+	Dim N As Node
+
+	Constructor(value As Number)
+		This.value = value
+		This.N = 0
+		Return This
+	EndConstructor
+EndClass
+
+Class List
+	Dim head, tail As Node
+	
+	Constructor()
+		Debug("LIST")
+
+		This.head = 0
+		This.tail = 0
+		Return This
+	EndConstructor
+
+	Sub add(value As Number)
+		Dim N As Node
+		N = new Node(value)
+
+		If Not This.head
+			This.head = N
+			This.tail = N
+		Else
+			This.tail.N = N
+			This.tail = N
+		EndIf
+	EndSub
+
+	Sub write()
+		Dim N As Node
+		N = This.head
+
+		While N <> 0
+			Debug(N.value)
+			N = N.N
+		EndWhile
+	EndSub
+EndClass

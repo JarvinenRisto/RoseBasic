@@ -1,0 +1,6 @@
+Class Hello
+	Main()
+		Screen.Print("Hello world!")
+		Keyboard.Wait()
+	EndMain
+EndClass

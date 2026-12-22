@@ -1,0 +1,31 @@
+Class MainClass
+  Main()
+	Dim x, y As Number
+
+	x = 7
+
+	Select x
+		Case 9
+			Screen.Print(9)
+		Default
+			Screen.Print(0)
+	
+			Select x
+			Case 7
+				Screen.Print("Seven")
+			EndSelect
+	EndSelect
+
+	If x == 5
+		Screen.Print(5)
+	ElseIf x == 6
+		Screen.Print(6)
+	ElseIf x == 7
+		Screen.Print(7)
+	Else
+		Screen.Print(0)
+	EndIf
+
+	Keyboard.Wait()
+  EndMain
+EndClass

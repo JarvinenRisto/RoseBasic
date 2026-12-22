@@ -1,0 +1,48 @@
+Class Variable
+    Const VAKIO = "Merkkijono: "
+
+    Dim testiTaulu(1) As Number
+
+    Main()
+        Dim liukuluku As Number
+	Dim kokonaisluku As Number
+	Dim merkkijono As String
+	Dim totuusArvo As Number
+
+	merkkijono = "Hello world!"
+	Screen.Print("Merkkijono: " + merkkijono)
+
+	kokonaisluku = 1
+	Screen.Print("Kokonaisluku: " + kokonaisluku)
+
+	liukuluku = 0.5
+	Screen.Print("Liukuluku: " + liukuluku)
+
+	totuusArvo = 0
+	Screen.Print("TotuusArvo: " + totuusArvo)
+
+	Dim x, y, i As Number
+	Dim taulukko(2,2) As Number
+
+	For x = 0 To 2
+	  For y = 0 To 2
+              taulukko(x,y) = y
+          Next
+	Next
+
+	For x = 0 To 2
+	  For y = 0 To 2
+	      Screen.Print(taulukko(x,y))
+          Next
+	Next
+
+	testiTaulu(1) = 99
+	Screen.Print(testiTaulu(1))
+
+	Dim yksiSoluinenTaulu(1) As Number
+	yksiSoluinenTaulu(0) = 10
+	Screen.Print(yksiSoluinenTaulu(0))
+
+        Keyboard.Wait()
+    EndMain
+EndClass

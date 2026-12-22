@@ -1,0 +1,30 @@
+Class Loop
+    Main()
+        Dim index As Number
+
+        For index = 0 To 9 Step 2
+	    If index = 4 Then Continue
+            Screen.Print("Hello world! " + index)
+        Next
+        
+        While index > 0
+            index -= 1
+	    If index = 2 Then Break
+        EndWhile
+
+        Screen.Print("index: " + index)
+
+        Repeat
+            index += 1
+
+            If index = 7 
+              Keyboard.Wait()
+              End
+            EndIf
+        Until index > 9
+
+        Screen.Print("index: " + index)
+        
+        Keyboard.Wait()
+    EndMain
+EndClass

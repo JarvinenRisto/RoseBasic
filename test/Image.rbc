@@ -1,0 +1,19 @@
+Class Hello
+    Main()
+        Dim tile As Image
+        tile = New Image("./data/Overworld.png")
+
+	Dim scale As Number
+	scale = 1
+
+        Repeat
+	   If Mouse.WheelDown() Then scale -= 1
+	   If Mouse.WheelUp() Then scale += 1
+
+	   Camera.SetScale(scale)
+
+	   tile.Draw(32,32, 0)
+           Screen.Draw()
+        Until Screen.ShouldClose()
+    EndMain
+EndClass
